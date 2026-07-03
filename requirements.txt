@@ -1,0 +1,15 @@
+ultralytics>=8.3.0
+opencv-python>=4.10.0
+numpy>=1.24.0
+pandas>=2.2.0
+openpyxl>=3.1.0
+PyYAML>=6.0
+faiss-cpu>=1.8.0.post1
+Pillow>=10.0.0
+streamlit>=1.44.0
+tqdm>=4.66.0
+scikit-learn>=1.5.0
+facenet-pytorch>=2.6.0
+# Optional for higher accuracy if your environment supports it:
+# insightface>=0.7.3
+# onnxruntime>=1.18.0
